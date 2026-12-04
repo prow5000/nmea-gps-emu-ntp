@@ -12,7 +12,7 @@ Instead of emulating complex 60kHz AM atomic radio signals (WWVB/MSF/DCF) or rel
 
 *Click the image above to watch the Raspberry Pi Pico W cartridge + 0.91" OLED sync the PV Electronics Dink Nixie clock via inverted NMEA-0183 serial (including bench power draw measurements).*
 
--fixed the wifi connection bug mentioned in the video by adding a radio warm-up delay + 10-second timeout retry loop
+-fixed the wifi connection bug mentioned in the video by adding a radio warm-up delay + 10-second timeout retry loop.
 
 
 ## 📁 Repository Structure
