@@ -7,8 +7,9 @@ Instead of emulating complex 60kHz AM atomic radio signals (WWVB/MSF/DCF) or rel
 📁 Repository Structure
 
 Each hardware platform has its own standalone directory containing a self-contained main.py script:
-Show Code
-Download diagram SVG
+├── picow/           # Raspberry Pi Pico W (Headless Wi-Fi NTP-to-GPS)
+├── picow-screen/    # Raspberry Pi Pico W + 0.91" I2C OLED Telemetry Display
+└── rpi3/            # Raspberry Pi 3 / Linux (pigpio DMA Waveform + systemd service)
 
 ⚡ Important Hardware Note: Serial Polarity Inversion
 
