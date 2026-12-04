@@ -8,9 +8,10 @@ import ssd1306
 # =====================================================================
 # 1. USER CONFIGURATION
 # =====================================================================
-WIFI_SSID     = "<SSID>"
-WIFI_PASSWORD = "<PASSWORD>"
-NTP_SERVER    = "pool.ntp.org"
+try:
+    from secrets import WIFI_SSID, WIFI_PASSWORD, NTP_SERVER
+except ImportError:
+    raise RuntimeError("Missing secrets.py! Copy secrets.example.py to secrets.py and upload it to the Pico.")
 
 INVERT_SERIAL = True
 GPS_BAUD      = 9600
