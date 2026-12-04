@@ -1,6 +1,6 @@
 # Nixie Clock NTP-to-GPS Time Emulator
 
-An open-source NMEA-0183 (`$GPRMC`) GPS emulator designed to synchronize vintage Nixie tube clocks (specifically tested on the **PV Electronics "Dink" Nixie Clock**) using accurate network time (NTP) over Wi-Fi or Ethernet.
+An open-source NMEA-0183 (`$GPRMC`) GPS emulator designed to synchronize vintage Nixie tube clocks (specifically tested on the older version **PV Electronics "Dink" Nixie Clock**) using accurate network time (NTP) over Wi-Fi or Ethernet.
 
 Instead of emulating complex 60kHz AM atomic radio signals (WWVB/MSF/DCF) or relying on indoor satellite reception, this project feeds valid, checksummed `$GPRMC` serial sentences directly into the clock's GPS receiver input once per second.
 
