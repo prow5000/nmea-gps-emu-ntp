@@ -7,11 +7,10 @@ import rp2
 # =====================================================================
 # 1. USER CONFIGURATION
 # =====================================================================
-WIFI_SSID     = "<SSID>"
-WIFI_PASSWORD = "<PASSWORD>"
-
-# Use "pool.ntp.org" OR your local NTP server IP (e.g., "192.168.1.10")
-NTP_SERVER    = "pool.ntp.org"
+try:
+    from secrets import WIFI_SSID, WIFI_PASSWORD, NTP_SERVER
+except ImportError:
+    raise RuntimeError("Missing secrets.py! Copy secrets.example.py to secrets.py and upload it to the Pico.")
 
 # SERIAL POLARITY TOGGLE:
 # True  = Inverted TTL (Plug directly into Dink clock's 'GPS IN' pin)
