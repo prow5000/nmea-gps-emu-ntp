@@ -8,7 +8,7 @@ Instead of emulating complex 60kHz AM atomic radio signals (WWVB/MSF/DCF) or rel
 
 ## 🎥 Live Demo
 
-[![Nixie Clock Time Sync Upgrades](https://youtube.com)](https://youtu.be/mAFQxVtPYgw "Watch the live demo on YouTube")
+[![Nixie Clock Time Sync Upgrades](https://img.youtube.com/vi/mAFQxVtPYgw/maxresdefault.jpg)](https://youtu.be/mAFQxVtPYgw "Watch the live demo on YouTube")
 
 *Click the image above to watch the Raspberry Pi Pico W cartridge + 0.91" OLED sync the PV Electronics Dink Nixie clock via inverted NMEA-0183 serial (including bench power draw measurements).*
 
