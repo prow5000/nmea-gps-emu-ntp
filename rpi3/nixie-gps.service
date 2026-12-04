@@ -1,0 +1,17 @@
+[Unit]
+Description=Nixie Clock NMEA GPS Emulator
+After=network-online.target time-sync.target pigpiod.service
+Wants=network-online.target time-sync.target
+Requires=pigpiod.service
+
+[Service]
+Type=simple
+# Replace 'pi' with your Linux username (check with `whoami`)
+User=pi
+WorkingDirectory=/home/pi/nixie-gps-emulator/rpi3
+ExecStart=/usr/bin/python3 -u /home/pi/nixie-gps-emulator/rpi3/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
