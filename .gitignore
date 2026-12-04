@@ -1,0 +1,21 @@
+# Wi-Fi & Local Credentials (Never commit actual secrets!)
+secrets.py
+**/secrets.py
+.env
+
+# Python / MicroPython Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Thonny / MicroPython IDE Artifacts
+.thonny/
+.mpremote/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
