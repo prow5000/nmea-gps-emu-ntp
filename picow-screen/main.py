@@ -95,15 +95,23 @@ def nmea_checksum(sentence):
 def connect_wifi():
     wlan = network.WLAN(network.STA_IF)
     wlan.active(True)
-    if not wlan.isconnected():
+    time.sleep(1.0)  # Let CYW43439 Wi-Fi radio finish initializing on cold boot
+
+    while not wlan.isconnected():
         show_boot_status("NIXIE NTP SYNC", "Wi-Fi Linking...", WIFI_SSID[:16])
+        wlan.disconnect()
+        time.sleep(0.2)
         wlan.connect(WIFI_SSID, WIFI_PASSWORD)
-        dots = 0
-        while not wlan.isconnected():
+
+        # Wait up to 10 seconds per attempt before resetting the connection
+        for attempt in range(30):
+            if wlan.isconnected():
+                break
             led.toggle()
-            dots = (dots + 1) % 4
-            show_boot_status("NIXIE NTP SYNC", "Wi-Fi Linking" + "." * dots, WIFI_SSID[:16])
-            time.sleep(0.3)
+            dots = "." * ((attempt % 3) + 1)
+            show_boot_status("NIXIE NTP SYNC", "Wi-Fi Linking" + dots, WIFI_SSID[:16])
+            time.sleep(0.33)
+
     led.on()
     ip = wlan.ifconfig()[0]
     show_boot_status("WI-FI LINKED", f"IP:{ip}", "Syncing NTP...")
