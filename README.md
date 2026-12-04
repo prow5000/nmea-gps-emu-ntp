@@ -65,5 +65,3 @@ Uses pigpio DMA hardware waveforms to generate jitter-free 9600-baud inverted se
 🧩 Optional: Hardware Satellite GPS Fallback Cartridge
 
 If swapping between NTP emulation and a physical u-blox GPS module (NEO-6M / NEO-8M) on the same inverted GPS IN socket, add a single NPN transistor inverter (2N3904 / 2N2222 with a 10kΩ base resistor and 4.7kΩ collector pull-up to 5V) to invert the GPS module's standard TTL TX output.
-If you'd like, I can also generate:
-A matching nixie-gps.service template file to include inside the rpi3/ folderA GitHub repo description and topic tags to help other Nixie clock builders find the project
