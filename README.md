@@ -89,3 +89,13 @@ Uses `pigpio` DMA hardware waveforms to generate jitter-free 9600-baud inverted 
 
 ## 🧩 Optional: Hardware Satellite GPS Fallback Cartridge
 If swapping between NTP emulation and a physical u-blox GPS module (`NEO-6M` / `NEO-8M`) on the same inverted `GPS IN` socket, add a single NPN transistor inverter (`2N3904` / `2N2222` with a 10kΩ base resistor and 4.7kΩ collector pull-up to 5V) to invert the GPS module's standard TTL `TX` output.
+
+---
+
+## 🔗 Related Projects
+
+If you are looking for C++ / ESP8266 implementations or newer PV Electronics clocks (which use 3.5mm jacks with standard non-inverted TTL), check out these similar community projects:
+
+* **[xSnowHeadx/FakeGPS](https://github.com)** — ESP8266-based NTP-to-NMEA emulator built for newer PV Electronics Nixie clocks.
+* **[kolins-cz/gps-time-emulator](https://github.com)** — ESP8266 NMEA time emulator for indoor Nixie clocks without satellite reception.
+* **[Bensge/ESP8266-NTP2NMEA](https://github.com)** — Lightweight ESP8266 SNTP-to-NMEA firmware for Nixie clock synchronization.
